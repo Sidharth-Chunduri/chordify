@@ -1,0 +1,9 @@
+name = "chord-lyrics"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+
+[vars]
+# Update these after running: modal deploy modal_chords.py
+# URL pattern: https://{workspace}--{app}-{function-name}.modal.run
+MODAL_CHORD_URL      = "https://chundurisidharth--chord-detector-detect-chords.modal.run"
+MODAL_TRANSCRIBE_URL = "https://chundurisidharth--chord-detector-transcribe-audio.modal.run"
